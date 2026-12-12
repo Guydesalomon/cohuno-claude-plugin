@@ -1,0 +1,14 @@
+{
+  "name": "cohuno",
+  "description": "Design, validate and test Cohuno process applications. Can save a new project, and build and save a signed release, after you approve. Reads your projects, releases and runtime status. Cannot send, publish, delete, pay, run or deploy.",
+  "owner": {
+    "name": "YOURF SAS"
+  },
+  "plugins": [
+    {
+      "name": "cohuno",
+      "source": "./",
+      "description": "Design, validate and test Cohuno process applications. Can save a new project, and build and save a signed release, after you approve. Reads your projects, releases and runtime status. Cannot send, publish, delete, pay, run or deploy."
+    }
+  ]
+}

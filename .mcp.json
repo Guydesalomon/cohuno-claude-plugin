@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cohuno": {
+      "type": "http",
+      "url": "https://cohuno.com/claude/mcp"
+    }
+  }
+}

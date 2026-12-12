@@ -1,0 +1,17 @@
+{
+  "name": "cohuno",
+  "version": "1.0.0",
+  "description": "Design, validate and test Cohuno process applications. Can save a new project, and build and save a signed release, after you approve. Reads your projects, releases and runtime status. Cannot send, publish, delete, pay, run or deploy.",
+  "author": {
+    "name": "YOURF SAS"
+  },
+  "homepage": "https://cohuno.com",
+  "license": "AGPL-3.0-only",
+  "keywords": [
+    "integration",
+    "workflow",
+    "soap",
+    "wsdl",
+    "xsd"
+  ]
+}
